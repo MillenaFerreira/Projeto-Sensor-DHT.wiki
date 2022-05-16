@@ -1,4 +1,3 @@
-## Ambiente Controlado
 
 O ambiente controlado é uma área cujos os parâmetros são devidamente controlados por aparelhos de monitoramento de temperatura, em especifico esses equipamentos controlam a pressão, temperatura, emissões radioativas, umidade e segregação. 
 Um exemplo claro de ambiente controlado é o laboratório. Nesse ambiente, sabemos que existe a necessidade de temperatura e pressão específicas, tanto para manter a integridade de materiais e substâncias, como para a segurança dos técnicos.
