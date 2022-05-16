@@ -2,8 +2,8 @@
 
 ## Equipe
 
-* Millena Ferreira
-* Renato Francisco
-* Gustavo Henrique
-* Emanuel Miguel
-* Lucas Francisco
+###  Millena Ferreira
+###  Renato Francisco
+### Gustavo Henrique
+###  Emanuel Miguel
+###  Lucas Francisco
