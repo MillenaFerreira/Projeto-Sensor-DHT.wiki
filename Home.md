@@ -2,8 +2,8 @@
 
 ## Equipe
 
-###  Emanuel Miguel
-###  [Gustavo Henrique](https://github.com/GustavoProjects)
+### [Emanuel Miguel](https://github.com/EmanuelMIC)
+### [Gustavo Henrique](https://github.com/GustavoProjects)
 ###  Renato Francisco
 ###  Millena Ferreira
-###  Lucas Francisco
+### [Lucas Francisco](https://github.com/lucasfranciscodasilva)
