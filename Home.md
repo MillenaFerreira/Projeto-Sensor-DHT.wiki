@@ -3,7 +3,7 @@
 ## Equipe
 
 ###  Emanuel Miguel
-###  [Gustavo Henrique](https://github.com/MillenaFerreira/MERGL/wiki/9.-Projeto-Eletr%C3%B4nico)
+###  [Gustavo Henrique](https://github.com/GustavoProjects)
 ###  Renato Francisco
 ###  Millena Ferreira
 ###  Lucas Francisco
