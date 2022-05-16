@@ -1,1 +1,1 @@
-# | [1] (https://github.com/MillenaFerreira/MERGL/wiki/1.-Introdu%C3%A7%C3%A3o/_edit)
+# | [1 ](https://github.com/MillenaFerreira/MERGL/wiki/1.-Introdu%C3%A7%C3%A3o)
