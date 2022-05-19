@@ -44,3 +44,11 @@ Ele utiliza o controlador HD44780, utilizado em toda indústria de LCD's como ba
 |:--:|
 ![image](https://user-images.githubusercontent.com/88831304/168301131-e7cd4ce0-8524-41f9-b305-04fc5ebd0ecb.png)
 | Pinagem do LCD |
+
+# Componentes
+Estes componentes foram usados para desenvolver a placa deste projeto
+
+|  |
+|:--:|
+![image](https://user-images.githubusercontent.com/88831304/169353550-ab0a5132-3d25-474d-9d04-adb548a5f079.png)
+| Tabela |
