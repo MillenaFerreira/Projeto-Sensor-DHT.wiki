@@ -4,6 +4,6 @@
 
 ### [Emanuel Miguel](https://github.com/EmanuelMIC)
 ### [Gustavo Henrique](https://github.com/GustavoProjects)
-###  Renato Francisco
+### [Renato Francisco](https://github.com/RenatoF15)
 ### [Millena Ferreira](https://github.com/MillenaFerreira)
 ### [Lucas Francisco](https://github.com/lucasfranciscodasilva)
